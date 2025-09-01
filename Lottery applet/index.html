@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>随机分组抽签小工具</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>随机分组抽签小工具</h1>
+        <div class="input-section">
+            <label for="names">请输入你的名字：</label><br>
+            <input id="names" type="text" placeholder="如：张三" />
+        </div>
+        <button id="draw-btn">加入并抽签分组</button>
+        <div id="result-section">
+            <h2>分组结果</h2>
+            <div id="groups"></div>
+        </div>
+    </div>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
